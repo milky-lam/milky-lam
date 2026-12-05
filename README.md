@@ -1,6 +1,6 @@
 <!-- 顶部赛博渐变波浪 Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,45:302b63,100:0ea5e9&height=220&section=header&text=Reinier&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20LLM%20Fine-Tuning%20%C2%B7%20Backend%20Engineering&descSize=18&descAlignY=62&animation=twinkling" alt="Reinier Cyber Header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,45:302b63,100:0ea5e9&height=220&section=header&text=Reinier&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=LLM%20Fine-Tuning%20%C2%B7%20Backend%20Engineering&descSize=18&descAlignY=62&animation=twinkling" alt="Reinier Cyber Header" />
 </div>
 
 <!-- 动态打字机标语 -->
