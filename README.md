@@ -15,9 +15,9 @@
 <!-- 🐍 贪吃蛇贡献图（明暗主题自适应） -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/milky-lam/milky-lam/output/github-snake-dark.svg?v=3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/milky-lam/milky-lam/output/github-snake-light.svg?v=3" />
-    <img width="100%" src="https://raw.githubusercontent.com/milky-lam/milky-lam/output/github-snake-dark.svg?v=3" alt="GitHub Contribution Snake" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/milky-lam/milky-lam/output/github-snake-dark-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/milky-lam/milky-lam/output/github-snake-light-green.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/milky-lam/milky-lam/output/github-snake-dark-green.svg" alt="GitHub Contribution Snake" />
   </picture>
 </div>
 
