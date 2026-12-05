@@ -12,34 +12,7 @@
 
 <br/>
 
----
-
-### 📊 GitHub Telemetry · 数据面板
-
-<div align="center">
-  <!-- 由 GitHub Actions 每日自动生成的赛博统计卡片（明暗主题自适应） -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/milky-lam/milky-lam/output/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/milky-lam/milky-lam/output/stats-light.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/milky-lam/milky-lam/output/stats-dark.svg" alt="GitHub Telemetry" />
-  </picture>
-</div>
-
-<br/>
-
-<div align="center">
-  <!-- 连续提交 Streak 统计（明暗主题自适应） -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=milky-lam&theme=tokyonight&hide_border=true&border_radius=12&background=0D1117&ring=38BDF8&fire=A855F7&currStreakLabel=38BDF8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=milky-lam&theme=default&hide_border=true&border_radius=12&ring=4F46E5&fire=6366F1&currStreakLabel=4F46E5" />
-    <img src="https://streak-stats.demolab.com?user=milky-lam&theme=tokyonight&hide_border=true&border_radius=12&background=0D1117&ring=38BDF8&fire=A855F7&currStreakLabel=38BDF8" alt="GitHub Streak" />
-  </picture>
-</div>
-
----
-
-### 🐍 Contribution Snake · 贪吃蛇贡献图
-
+<!-- 🐍 贪吃蛇贡献图（明暗主题自适应） -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/milky-lam/milky-lam/output/github-snake-dark.svg" />
