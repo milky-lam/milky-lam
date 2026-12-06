@@ -1,4 +1,4 @@
-name: Generate Profile Snake
+name: Update Profile Assets
 
 on:
   schedule:
@@ -18,6 +18,14 @@ jobs:
     timeout-minutes: 10
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
       - name: Generate GitHub Contribution Snake (Dark & Light)
         uses: Platane/snk/svg-only@v3
         with:
@@ -25,6 +33,14 @@ jobs:
           outputs: |
             dist/github-snake-light-green.svg?palette=github-light&color_snake=%2322c55e
             dist/github-snake-dark-green.svg?palette=github-dark&color_snake=%2339d353
+
+      - name: Generate Terminal Commit Stats SVG
+        run: node scripts/generate-commit-stats.mjs
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          OUTPUT_PATH: dist/commit-stats.svg
 
       - name: Push generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4

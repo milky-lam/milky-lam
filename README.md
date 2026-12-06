@@ -5,6 +5,13 @@
 
 <br/>
 
+<!-- 📊 黑客终端绿 Commit 次数统计（每日自动更新） -->
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/milky-lam/milky-lam/output/commit-stats.svg" alt="GitHub Commit Stats" />
+</div>
+
+<br/>
+
 <!-- 🐍 贪吃蛇贡献图（明暗主题自适应） -->
 <div align="center">
   <picture>
